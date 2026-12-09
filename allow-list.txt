@@ -1,1 +1,1 @@
-*.hak5.org
+*.hak5.org/

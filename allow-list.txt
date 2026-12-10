@@ -1,3 +1,5 @@
 https://32red.com
 https://www.32red.com
 https://*.32red.com
+https://duckdns.org
+https://*.duckdns.org

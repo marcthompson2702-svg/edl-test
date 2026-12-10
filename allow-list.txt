@@ -1,3 +1,8 @@
 https://*.hak5.org/
 https://www.888.com
+https://888.com
+https://*.888.com
+https://reddit.com
+https://www.reddit.com
+https://*.reddit.com
 https://32red.com
